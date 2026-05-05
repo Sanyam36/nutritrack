@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "serverless.js": {
+      "maxDuration": 30
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/serverless.js"
+    }
+  ]
+}

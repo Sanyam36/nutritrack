@@ -1,8 +1,16 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+beforeEach(() => {
+  global.fetch = jest.fn(() => new Promise(() => {}));
+  window.localStorage.clear();
+});
+
+afterEach(() => {
+  jest.resetAllMocks();
+});
+
+test('renders the auth screen', async () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(await screen.findByText(/Welcome back! Sign in to continue tracking\./i)).toBeInTheDocument();
 });

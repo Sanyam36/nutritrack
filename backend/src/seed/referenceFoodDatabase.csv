@@ -1,0 +1,174 @@
+Category,Food Item,Calories (kcal per 100g)
+Cereals & Grains,Oats (जई),385
+Cereals & Grains,Milled Rice (चावल मिल्ड),360
+Cereals & Grains,Husked Rice (चावल भूसी रहित),357
+Cereals & Grains,Maize / Popcorn (मक्का),356
+Cereals & Grains,Fonio Flour (फॉनियो का आटा),355
+Cereals & Grains,Buckwheat Flour (एक प्रकार का अनाज),344
+Cereals & Grains,Sorghum Flour (ज्वार),343
+Cereals & Grains,Barley Pearled (जौ),346
+Cereals & Grains,Quinoa (क्विनोआ),342
+Cereals & Grains,Millet (बाजरा),340
+Cereals & Grains,Whole Wheat (साबुत गेहूं),334
+Cereals & Grains,Rye (राई),319
+Cereals & Grains,Rice Paddy (धान - भूसी के साथ),280
+Cereals & Grains,Rice Bran (चावल की भूसी),276
+Cereals & Grains,Wheat Bran (गेहूं की भूसी),213
+Pulses & Legumes,Lupins (ल्यूपिन्स),390
+Pulses & Legumes,Bambara Beans (बम्बारा बीन्स),365
+Pulses & Legumes,Chick-peas (छोले),358
+Pulses & Legumes,Peas / Lentils (सूखी मटर / दाल),346
+Pulses & Legumes,Pigeon Peas (ब्रॉड बीन्स / अरहर),343
+Pulses & Legumes,Cow Peas Dry (लोबिया),342
+Pulses & Legumes,Dry Beans (राजमा / सामान्य बीन्स),341
+Pulses & Legumes,Flour of Pulses (दालों का आटा),340
+Roots & Tubers,Cassava Raw (कच्चा कसावा),109
+Roots & Tubers,Yautia / Cocoyam (याउतिया),109
+Roots & Tubers,Yams (रतालू),101
+Roots & Tubers,Sweet Potatoes (शकरकंद),92
+Roots & Tubers,Taro (तारो),86
+Roots & Tubers,Potatoes Raw (कच्चा आलू),67
+Vegetables,Edamame (एडामेम),155
+Vegetables,Yam (रतालू),114
+Vegetables,Potato (आलू),77
+Vegetables,Green Peas (हरी मटर),70
+Vegetables,Corn (मकई),54
+Vegetables,Brussels Sprouts (ब्रसेल्स स्प्राउट्स),42
+Vegetables,Acorn Squash (एकोर्न स्क्वैश),40
+Vegetables,Kale (केल),39
+Vegetables,Beetroot / Butternut Squash (चुकंदर),36
+Vegetables,Onion (प्याज),35
+Vegetables,Carrot / Broccoli (गाजर / ब्रोकली),34
+Vegetables,Bean Sprouts (बीन स्प्राउट्स),31
+Vegetables,Cauliflower (फूलगोभी),30
+Vegetables,Cabbage (पत्तागोभी),27
+Vegetables,Spinach / Asparagus (पालक / शतावरी),25
+Vegetables,Turnips / Leek (शलजम / लीक),23
+Vegetables,Red Peppers (लाल मिर्च),21
+Vegetables,Artichoke (आटिचोक),18
+Vegetables,Romaine Lettuce (रोमेन लेट्यूस),17
+Vegetables,Zucchini (तोरी),16
+Vegetables,Cucumber / Iceberg Lettuce (खीरा),14
+Vegetables,Pumpkin (कद्दू),13
+Vegetables,Radish (मूली),12
+Vegetables,Chicory (चिकोरी),11
+Vegetables,Celery (अजवाइन),9
+Vegetables,Mushroom (मशरूम),7
+Fruits,Fresh Coconut Meat (ताजा नारियल),351
+Fruits,Dried Dates (सूखे खजूर),235
+Fruits,Avocado (एवोकैडो),171
+Fruits,Banana (केला),81
+Fruits,Cherries (चेरी),63
+Fruits,Lychee (लीची),58
+Fruits,Mango (आम),48
+Fruits,Apple / Fresh Figs (सेब / ताजे अंजीर),43
+Fruits,Clementines (क्लेमेंटाइन),41
+Fruits,Grapefruit (अंगूर),34
+Fruits,Kiwi (कीवी),32
+Fruits,Apricot (खुबानी),31
+Fruits,Blackberries (ब्लैकबेरी),21
+Fruits,Lemon (नींबू),19
+Fruits,Cranberries (क्रैनबेरी),15
+Fruits,Lime (लाइम),9
+Meat & Poultry,Streaky Bacon / Pork Belly (पोर्क बेली),276
+Meat & Poultry,Lamb Breast (मेमने का सीना),287
+Meat & Poultry,Beef Minced (बीफ कीमा),225
+Meat & Poultry,Pork Loin Steak (पोर्क लोइन स्टेक),225
+Meat & Poultry,Standard Bacon (बेकन),215
+Meat & Poultry,Dried Salted Smoked Beef (सूखा नमकीन बीफ),203
+Meat & Poultry,Lamb Neck (मेमने की गर्दन),203
+Meat & Poultry,Lamb Minced (मेमना कीमा),196
+Meat & Poultry,Pork Ribs (पोर्क पसलियां),195
+Meat & Poultry,Pork Minced (पोर्क कीमा),164
+Meat & Poultry,Lean Minced Lamb (दुबला मेमना कीमा),156
+Meat & Poultry,Beef Boneless (बोनलेस बीफ),150
+Meat & Poultry,Beef Stewing Steak (बीफ स्टूइंग स्टेक),146
+Meat & Poultry,Duck Breast Skinless (त्वचा रहित बत्तख),137
+Meat & Poultry,Beef Sirloin Steak (बीफ सिरलॉइन),134
+Meat & Poultry,Turkey Meat (टर्की का मांस),126
+Meat & Poultry,Lean Minced Beef (दुबला बीफ कीमा),125
+Meat & Poultry,Beef Rump Steak (बीफ रंप स्टेक),125
+Meat & Poultry,Goat Meat (बकरी का मांस),123
+Meat & Poultry,Chicken Meat (चिकन का मांस),122
+Meat & Poultry,Chicken Dark Meat (गहरा चिकन मांस),109
+Meat & Poultry,Chicken Light Meat (हल्का चिकन मांस),106
+Meat & Poultry,Buffalo Meat (भैंस का मांस),77
+Dairy & Animal Fats,Lard / Tallow / Fish Oil (सुअर की चर्बी / टैलो),902
+Dairy & Animal Fats,Ghee (घी),873
+Dairy & Animal Fats,Butter (मक्खन),717
+Dairy & Animal Fats,Dry Whole Milk (सूखा संपूर्ण दूध),496
+Dairy & Animal Fats,Casein (कैसिइन),427
+Dairy & Animal Fats,Whole Milk Cheese (संपूर्ण दूध पनीर),387
+Dairy & Animal Fats,Skim Milk Dry (सूखा स्किम दूध),362
+Dairy & Animal Fats,Condensed Milk (गाढ़ा दूध),321
+Dairy & Animal Fats,Sheep Milk Cheese (भेड़ के दूध का पनीर),310
+Dairy & Animal Fats,Skim Milk Cheese (स्किम दूध का पनीर),247
+Dairy & Animal Fats,Fresh Cream (ताजा क्रीम),195
+Dairy & Animal Fats,Evaporated Milk (वाष्पित दूध),134
+Dairy & Animal Fats,Buffalo Milk (भैंस का दूध),97
+Dairy & Animal Fats,Sheep Milk (भेड़ का दूध),94
+Dairy & Animal Fats,Whole Cow Milk / Yoghurt (गाय का ताजा दूध / दही),61
+Dairy & Animal Fats,Skim Milk (स्किम दूध),35
+Oils & Sugars,Vegetable Oils (वनस्पति तेल),884
+Oils & Sugars,Sugar Crops NES (चीनी फसलें),390
+Oils & Sugars,Refined Sugar (परिष्कृत शर्करा),387
+Oils & Sugars,Lactose (लैक्टोज),387
+Oils & Sugars,Fructose / Maltose (फ्रुक्टोज / माल्टोज),375
+Oils & Sugars,Centrifugal Raw Sugar (कच्ची चीनी),373
+Oils & Sugars,Glucose and Dextrose (ग्लूकोज और डेक्सट्रोज),368
+Oils & Sugars,Noncentrifugal Sugar (गुड़ प्रकार),351
+Oils & Sugars,Maple Sugar (मेपल शुगर),348
+Oils & Sugars,Isoglucose (आइसोग्लुकोस),318
+Oils & Sugars,Sugar Flavoured / Confectionery (कन्फेक्शनरी),310
+Oils & Sugars,Honey (शहद),298
+Oils & Sugars,Molasses (शीरा),232
+Oils & Sugars,Sugar Beets Raw (कच्चा चुकंदर),70
+Oils & Sugars,Sugar Cane Raw (कच्चा गन्ना),30
+Snacks & Sweets,Walkers Salt & Vinegar Crisps,524
+Snacks & Sweets,Mini Cheddars Original,516
+Snacks & Sweets,Chocolate Popcorn,516
+Snacks & Sweets,KP Hula Hoops Original,500
+Snacks & Sweets,Kettle Chips Lightly Salted,480
+Snacks & Sweets,Walkers Doritos Cool Original,442
+Snacks & Sweets,Salted Popcorn,396
+Snacks & Sweets,Baked Crisps,392
+Snacks & Sweets,Toffee Popcorn,370
+Snacks & Sweets,Cadbury Dairy Milk,530
+Snacks & Sweets,Snickers Bar,510
+Snacks & Sweets,Maltesers,505
+Snacks & Sweets,Galaxy Minstrels,504
+Snacks & Sweets,Twix Bar,489
+Snacks & Sweets,Mars Bar,448
+Snacks & Sweets,Starburst Chewy Fruit,404
+Snacks & Sweets,Haribo Starmix,354
+Snacks & Sweets,Jelly Beans,352
+Snacks & Sweets,Maynards Wine Gums,317
+Condiments,Mayonnaise (मेयोनेज़),757
+Condiments,Ranch Dressing,106
+Condiments,Tomato Ketchup (केचप),108
+Condiments,Tartar Sauce (टार्टर सॉस),63
+Condiments,Greek Yogurt (ग्रीक योगर्ट),59
+Condiments,Hummus (हुम्मस),36
+Condiments,Barbecue Sauce (बार्बेक्यू सॉस),29
+Condiments,Mustard (सरसों),15
+Condiments,Salsa (साल्सा),10
+Condiments,Soy Sauce (सोया सॉस),5
+Global Dishes,Chow Mein Noodles (चाउ मीन),475
+Global Dishes,Middle Eastern Halva (हलवा),469
+Global Dishes,Baklava (बाकलावा),377
+Global Dishes,Falafel (फलाफेल),329
+Global Dishes,Middle Eastern Platter (मध्य पूर्वी प्लैटर),252
+Global Dishes,Chicken Nuggets (चिकन नगेट्स),222
+Global Dishes,Vietnamese Spring Rolls (स्प्रिंग रोल),205
+Global Dishes,Spicy Tuna Sushi Roll (स्पाइसी टूना रोल),175
+Global Dishes,Chinese Fried Rice (चीनी फ्राइड राइस),174
+Global Dishes,Margherita Lasagna (मार्गेरिटा लज़ान्या),114
+Global Dishes,California Sushi Roll (कैलिफ़ोर्निया सुशी रोल),93
+Beverages (per 100ml),Whole Milk (संपूर्ण दूध),62
+Beverages (per 100ml),Cranberry Juice (क्रैनबेरी जूस),57
+Beverages (per 100ml),Apple Juice (सेब का रस),48
+Beverages (per 100ml),Orange Juice (संतरे का रस),45
+Beverages (per 100ml),Soda / Cola (मानक सोडा),44
+Beverages (per 100ml),Skim Milk (स्किम दूध),35
+Beverages (per 100ml),Sports Drink (स्पोर्ट्स ड्रिंक),26
+Beverages (per 100ml),Black Coffee / Tea (ब्लैक कॉफ़ी / चाय),0
