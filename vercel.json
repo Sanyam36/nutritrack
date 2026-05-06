@@ -1,3 +1,13 @@
 {
-  "buildCommand": "CI=false npm run build"
+  "buildCommand": "CI=false npm run build",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://backend-seven-vert-27.vercel.app/api/$1"
+    },
+    {
+      "source": "/uploads/(.*)",
+      "destination": "https://backend-seven-vert-27.vercel.app/uploads/$1"
+    }
+  ]
 }
